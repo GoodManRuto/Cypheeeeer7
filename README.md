@@ -138,11 +138,11 @@ Cloud Security   [####------]  40%
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Cypheeeeer7&custom_title=GoodMan%E3%83%AB%E3%83%88%27s%20GitHub%20Stats&show_icons=true&bg_color=000000&title_color=ff5500&text_color=ffffff&icon_color=e60000&border_color=8b0000" width="90%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=GoodManRuto&custom_title=GoodMan%E3%83%AB%E3%83%88%27s%20GitHub%20Stats&show_icons=true&bg_color=000000&title_color=ff5500&text_color=ffffff&icon_color=e60000&border_color=8b0000" width="90%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cypheeeeer7&layout=compact&bg_color=000000&title_color=ff5500&text_color=ffffff&border_color=8b0000" width="90%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GoodManRuto&layout=compact&bg_color=000000&title_color=ff5500&text_color=ffffff&border_color=8b0000" width="90%"/>
 
-<img src="https://streak-stats.demolab.com?user=Cypheeeeer7&background=000000&border=8B0000&ring=E60000&fire=FF5500&currStreakLabel=FF5500&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=FFFFFF&dates=888888" width="90%"/>
+<img src="https://streak-stats.demolab.com?user=GoodManRuto&background=000000&border=8B0000&ring=E60000&fire=FF5500&currStreakLabel=FF5500&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=FFFFFF&dates=888888" width="90%"/>
 
 </div>
 
@@ -166,7 +166,7 @@ Solved it? Let's talk.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-Cypheeeeer7-000000?style=for-the-badge&logo=github)](https://github.com/Cypheeeeer7)
+[![GitHub](https://img.shields.io/badge/GITHUB-GoodManRuto-000000?style=for-the-badge&logo=github)](https://github.com/GoodManRuto)
 
 *"Code without security is a vulnerability waiting to be exploited."*
 
